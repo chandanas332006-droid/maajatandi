@@ -42,7 +42,7 @@ const bestsellers = [
 const gallery = [
   { img: 'images/hero.png', label: 'Breakfast Thali', large: true },
   { img: 'images/masala_dosa.png', label: 'Masala Dosa' },
-  { img: 'images/benne_dosa.png', label: 'Benne Dosa' },
+  { img: 'images/WhatsApp Image 2026-04-26 at 21.04.12.jpeg', label: 'Benne Dosa' },
   { img: 'images/idli_vada.png', label: 'Idli-Vada Combo' },
   { img: 'images/kesari_bath.png', label: 'Kesari Bath' },
 ];
